@@ -1,6 +1,6 @@
 # Simple Calculator
 
-A clean, modern calculator web application built with vanilla JavaScript. Designed to be easily expandable with new features and operations.
+A clean, modern calculator web application built with vanilla JavaScript for demonstration purposes. Designed to be easily expandable with new features and operations.
 
 ## Features
 
